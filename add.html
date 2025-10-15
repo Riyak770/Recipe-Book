@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add a Recipe</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header>
+    <h1>Add And Save New Recipe 🍲</h1>
+    <nav>
+      <a href="index.html">← Back to Recipes</a>
+    </nav>
+  </header>
+
+  <section class="form-section">
+    <form id="recipeForm">
+      <input type="text" id="title" placeholder="Recipe Title" required />
+      <input type="text" id="ingredients" placeholder="Ingredients (comma-separated)" required />
+      <textarea id="steps" rows="4" placeholder="Steps to prepare..." required></textarea>
+      <input type="file" id="imageInput" accept="image/*" />
+      <button type="submit">Save Recipe</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Made with 💖 by Riya Kadam</p>
+  </footer>
+
+  <script src="add.js"></script>
+</body>
+</html>

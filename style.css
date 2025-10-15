@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Raleway', sans-serif;
+  background-color: #fff9f3;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  padding: 7rem 2rem;
+  background-image: url('header.bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: rgb(236, 230, 230);
+  position: relative;
+}
+
+header::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+ 
+}
+
+header * {
+  position: relative;
+  z-index: 2;
+}
+
+
+header h1 {
+  color: #fff;
+  font-size: 4rem;
+  margin-bottom: 0.5rem;
+}
+
+nav a {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #040653;
+  padding: 10px 15px;
+  margin: 0 5px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+
+.hero {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+#searchBar {
+  padding: 12px 20px;
+  width: 80%;
+  max-width: 500px;
+  border: 2px solid #040653;
+  border-radius: 30px;
+  outline: none;
+  margin-top: 1rem;
+}
+
+.form-section {
+  max-width: 700px;
+  margin: 2rem auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-section h2 {
+  text-align: center;
+  color: #040653;
+  margin-bottom: 1rem;
+}
+
+input[type="text"],
+textarea,
+input[type="file"],
+button {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #040653;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #040653;
+}
+
+.recipes-section {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.recipes-section h2 {
+  text-align: center;
+  color: #170a53;
+  margin-bottom: 1.5rem;
+}
+
+.recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.recipe-card {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.07);
+  transition: transform 0.3s ease;
+}
+
+.recipe-card:hover {
+  transform: scale(1.02);
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #040653;
+  color: white;
+  margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+  #searchBar {
+    width: 90%;
+  }
+
+  .recipe-card img {
+    height: 160px;
+  }
+}
